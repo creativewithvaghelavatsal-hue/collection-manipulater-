@@ -11,70 +11,73 @@
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
-![Made With Love](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red?style=for-the-badge)
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<br/>
+
+<img src="https://media.giphy.com/media/HDRRZH2gsPFAI/giphy.gif" width="350">
+
+<sub>Me, staring at the terminal after finishing this project</sub>
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
-- [Project Overview](#-project-overview)
-- [Objective](#-objective)
-- [Features](#-features)
-- [Concepts Demonstrated](#-concepts-demonstrated)
-- [Program Flow](#-program-flow)
-- [Project Structure](#-project-structure)
-- [Installation](#-installation)
-- [Usage](#-usage)
-- [Example Interaction](#-example-interaction)
-- [Assumptions Made](#-assumptions-made)
-- [Future Improvements](#-future-improvements)
-- [Author](#-author)
+- [Project Overview](#project-overview)
+- [Objective](#objective)
+- [Features](#features)
+- [Concepts Demonstrated](#concepts-demonstrated)
+- [Program Flow](#program-flow)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Example Interaction](#example-interaction)
+- [Assumptions Made](#assumptions-made)
+- [Future Improvements](#future-improvements)
+- [Author](#author)
 
 ---
 
-## 🚀 Project Overview
-
-<img align="right" width="180" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385fa93ff5.gif">
+## Project Overview
 
 **Student Data Organizer** is a menu-driven Python console application that manages a collection of student records. It was built as part of an intermediate-level Python exam project titled **"Collection Manipulator"**, and focuses on applying core Python data-handling concepts in a single, cohesive, real-world-style program.
 
-The program lets you **add, view, update, delete**, and **summarize** student information entirely from the command line, while cleanly demonstrating how Python's built-in collection types behave differently — some flexible, some fixed.
+The program lets you add, view, update, delete, and summarize student information entirely from the command line, while cleanly demonstrating how Python's built-in collection types behave differently — some flexible, some fixed.
 
-<br clear="right"/>
+<div align="center">
+<img src="https://media.giphy.com/media/l0HlNaQ6gWfllcjDO/giphy.gif" width="350">
+<br/>
+<sub>Writing my first working version of this program</sub>
+</div>
 
 ---
 
-## 🎯 Objective
+## Objective
 
 > Create a Python program called **Student Data Organizer** that manages a collection of student records, applying intermediate-level concepts such as **string formatting and manipulation**, **collection data types** (List, Tuple, Set, Dictionary), **mutability and immutability**, **type casting**, and the **`del`** keyword.
 
 ---
 
-## ✨ Features
+## Features
 
-<div align="center">
-
-| 🧩 Feature | 📌 Description |
-|:---|:---|
-| 👤 **Add Student** | Collects and stores a new student's full details |
-| 📋 **Display All Students** | Neatly formatted list of every student on record |
-| ✏️ **Update Student Info** | Modify mutable fields like age, grade, or subjects |
-| 🗑️ **Delete Student** | Remove a student record permanently using their ID |
-| 📚 **Display Subjects Offered** | Shows all *unique* subjects across every student |
-| 🔠 **Formatted Output** | Clean, human-readable console formatting via f-strings |
-
-</div>
+| Feature | Description |
+|---|---|
+| **Add Student** | Collects and stores a new student's full details |
+| **Display All Students** | Neatly formatted list of every student on record |
+| **Update Student Info** | Modify mutable fields like age, grade, or subjects |
+| **Delete Student** | Remove a student record permanently using their ID |
+| **Display Subjects Offered** | Shows all unique subjects across every student |
+| **Formatted Output** | Clean, human-readable console formatting via f-strings |
 
 ---
 
-## 🧠 Concepts Demonstrated
+## Concepts Demonstrated
 
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="500">
+<img src="https://media.giphy.com/media/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="350">
+<br/>
+<sub>Trying to explain the difference between a list and a tuple to my group members</sub>
 </div>
 
 | Concept | How It's Used |
@@ -91,18 +94,18 @@ The program lets you **add, view, update, delete**, and **summarize** student in
 
 ---
 
-## 🔄 Program Flow
+## Program Flow
 
 ```mermaid
 flowchart TD
-    A([🎓 Start Program]) --> B[Display Welcome Message]
+    A([Start Program]) --> B[Display Welcome Message]
     B --> C{Show Menu}
     C -->|1| D[Add Student]
     C -->|2| E[Display All Students]
     C -->|3| F[Update Student Info]
     C -->|4| G[Delete Student]
     C -->|5| H[Display Subjects Offered]
-    C -->|6| I([👋 Exit Program])
+    C -->|6| I([Exit Program])
     D --> C
     E --> C
     F --> C
@@ -112,7 +115,7 @@ flowchart TD
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 student-data-organizer/
@@ -124,10 +127,7 @@ student-data-organizer/
 
 ---
 
-## ⚙️ Installation
-
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="35" align="left">
-<br clear="left"/>
+## Installation
 
 1. **Clone the repository**
 
@@ -148,11 +148,17 @@ python --version
 python student_data_organizer.py
 ```
 
-No external libraries are required — this project uses only Python's standard library. ✅
+No external libraries are required — this project uses only Python's standard library.
+
+<div align="center">
+<img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="300">
+<br/>
+<sub>It compiled on the first try</sub>
+</div>
 
 ---
 
-## 🖥️ Usage
+## Usage
 
 Once running, you'll be greeted with a menu. Simply type the number corresponding to the action you'd like to perform:
 
@@ -169,7 +175,7 @@ Follow the on-screen prompts to enter or modify student information.
 
 ---
 
-## 💻 Example Interaction
+## Example Interaction
 
 ```text
 Welcome to the Student Data Organizer!
@@ -200,9 +206,15 @@ Select an option:
 Student ID: 101 | Name: Alice | Age: 20 | Grade: B+ | Subjects: Math, Science, English
 ```
 
+<div align="center">
+<img src="https://media.giphy.com/media/l46Cy1rHbQ92uuLXa/giphy.gif" width="300">
+<br/>
+<sub>Alice has entered the database. There is no escape now.</sub>
+</div>
+
 ---
 
-## 📝 Assumptions Made
+## Assumptions Made
 
 - Student ID is treated as a unique identifier (string) for lookup, update, and deletion.
 - Date of Birth and Student ID together represent the "tuple" (immutable) portion of each record, conceptually — they are not altered once a student is added.
@@ -212,34 +224,49 @@ Student ID: 101 | Name: Alice | Age: 20 | Grade: B+ | Subjects: Math, Science, E
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
-- ✅ Add input validation (e.g., numeric checks for age, date format checks for DOB)
-- ✅ Persist data to a file or database (JSON/SQLite) so records aren't lost on exit
-- ✅ Add search/filter functionality (by grade, subject, or age range)
-- ✅ Export student data to CSV
-- ✅ Unit tests for each function
+- Add input validation (e.g., numeric checks for age, date format checks for DOB)
+- Persist data to a file or database (JSON/SQLite) so records aren't lost on exit
+- Add search/filter functionality (by grade, subject, or age range)
+- Export student data to CSV
+- Unit tests for each function
+
+<div align="center">
+<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" width="300">
+<br/>
+<sub>Me, adding "Future Improvements" I will probably never build</sub>
+</div>
 
 ---
 
-## 👤 Author
+## Author
 
 <div align="center">
 
 **[Your Name]**
 
-📧 [your.email@example.com](mailto:your.email@example.com)
+[creativewithvaghela.vatsal@gmail.com](mailto:creativewithvaghela.vatsal@gmail.com)
 
-<a href="mailto:your.email@example.com">
+<a href="mailto:creativewithvaghela.vatsal@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/<your-username>">
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+<a href="https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <br/><br/>
 
 *This project was completed as part of an academic exam assignment. All code is original and written independently.*
+
+<img src="https://media.giphy.com/media/3ohhwLh5dysYFjab3G/giphy.gif" width="250">
+<br/>
+<sub>Submitting this five minutes before the deadline</sub>
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
