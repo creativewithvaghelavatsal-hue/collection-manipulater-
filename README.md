@@ -151,7 +151,7 @@ python student_data_organizer.py
 No external libraries are required — this project uses only Python's standard library.
 
 <div align="center">
-<img src="https://media.giphy.com/media/13GIgrGdslD9oQ/giphy.gif" width="300">
+
 <br/>
 <sub>It compiled on the first try</sub>
 </div>
