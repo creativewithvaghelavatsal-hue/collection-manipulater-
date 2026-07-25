@@ -271,3 +271,6 @@ Student ID: 101 | Name: Alice | Age: 20 | Grade: B+ | Subjects: Math, Science, E
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
 </div>
+
+video explaine 
+google drive :- https://drive.google.com/file/d/1jLhpK2X0TeaV_J5biiBOOg845brC4IJ7/view?usp=sharing
